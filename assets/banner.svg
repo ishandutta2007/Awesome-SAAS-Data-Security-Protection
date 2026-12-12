@@ -232,7 +232,7 @@
     <!-- Title -->
     <text x="180" y="125" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" 
           font-size="42" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
-      Awesome SAAS Data Security & Protection
+      Awesome SAAS Data Security &amp; Protection
     </text>
     
     <!-- Subtitle -->
