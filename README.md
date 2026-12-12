@@ -74,7 +74,7 @@ The **SaaS Data Security & Protection market** is estimated at **$12–15 billio
 
 ## Open-Source GitHub Projects
 
-| Stars | Project | Category | Description | License |
+| GitHub_Stars | Project | Category | Description | License |
 |-------|---------|----------|-------------|---------|
 | [![Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers) | **[Airbyte](https://github.com/airbytehq/airbyte)** (`airbytehq/airbyte`) | Data Integration / ELT / SaaS Backup | Leading open-source data integration platform with 500+ connectors (Salesforce, HubSpot, Zendesk, Jira, Stripe, Slack) enabling automated incremental backups of SaaS records into owned databases or S3. | MIT |
 | [![Stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers) | **[Restic](https://github.com/restic/restic)** (`restic/restic`) | Encrypted Backup / Deduplication | Fast, secure, deduplicated open-source backup program providing end-to-end AES-256 encrypted snapshots to immutable S3-compatible object storage for self-hosted SaaS data archives. | BSD-2-Clause |
@@ -99,7 +99,7 @@ The **SaaS Data Security & Protection market** is estimated at **$12–15 billio
 | [![Stars](https://img.shields.io/github/stars/rohitcoder/hawk-eye?style=social&color=white)](https://github.com/rohitcoder/hawk-eye/stargazers) | **[Hawk Eye](https://github.com/rohitcoder/hawk-eye)** (`rohitcoder/hawk-eye`) | PII Discovery / S3 & Database Scanning | Open-source PII and sensitive data discovery scanner designed to inspect S3 buckets, databases, filesystems, and SaaS exports for exposed personal and financial records. | MIT |
 | [![Stars](https://img.shields.io/github/stars/Ed-X-Labs/pii-codex?style=social&color=white)](https://github.com/Ed-X-Labs/pii-codex/stargazers) | **[PII-Codex](https://github.com/Ed-X-Labs/pii-codex)** (`Ed-X-Labs/pii-codex`) | PII Detection / Redaction / Data Discovery | Open-source PII and sensitive data discovery framework for scanning SaaS exports, databases, and filesystems for exposed personal and financial records. | Apache-2.0 |
 
-> **Star counts are live** (badges link to each repo's stargazers page). Table sorted by GitHub stars descending (as of Dec 2026).
+> **Stars_Counts are live** (badges link to each repo's stargazers page). Table sorted by GitHub_Stars descending (as of Dec 2026).
 
 ---
 
@@ -110,7 +110,7 @@ The **SaaS Data Security & Protection market** is estimated at **$12–15 billio
 3. Follow the existing format: table row for SaaS, badge + row for Open-Source
 4. Keep descriptions factual, concise, and link to official sites
 5. For SaaS: include verified pricing, free trial details, and company size metrics
-6. For Open-Source: ensure the star badge uses the correct repo path
+6. For Open-Source: ensure the Stars_Badge uses the correct repo path
 7. Submit a Pull Request
 
 ---
