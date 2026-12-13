@@ -1,158 +1,92 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
   <defs>
-    <!-- Gradients -->
     <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0d1117"/>
-      <stop offset="50%" style="stop-color:#161b22"/>
-      <stop offset="100%" style="stop-color:#0d1117"/>
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
     </linearGradient>
-    
+
     <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#58a6ff"/>
-      <stop offset="50%" style="stop-color:#a371f7"/>
-      <stop offset="100%" style="stop-color:#f78166"/>
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#f78166"/>
     </linearGradient>
-    
+
     <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#8b949e"/>
-      <stop offset="100%" style="stop-color:#58a6ff"/>
+      <stop offset="0%" stop-color="#8b949e"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
     </linearGradient>
-    
+
     <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3"/>
-      <stop offset="100%" style="stop-color:#58a6ff;stop-opacity:0"/>
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
     </radialGradient>
-    
+
     <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:#a371f7;stop-opacity:0.25"/>
-      <stop offset="100%" style="stop-color:#a371f7;stop-opacity:0"/>
+      <stop offset="0%" stop-color="#a371f7" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#a371f7" stop-opacity="0"/>
     </radialGradient>
-    
+
     <radialGradient id="glow3" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:#f78166;stop-opacity:0.2"/>
-      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0"/>
+      <stop offset="0%" stop-color="#f78166" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f78166" stop-opacity="0"/>
     </radialGradient>
-    
-    <!-- Animated gradient for border -->
+
     <linearGradient id="borderGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#58a6ff">
-        <animate attributeName="offset" values="0%;100%;0%" dur="4s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" style="stop-color:#a371f7">
-        <animate attributeName="offset" values="50%;150%;50%" dur="4s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" style="stop-color:#f78166">
-        <animate attributeName="offset" values="100%;200%;100%" dur="4s" repeatCount="indefinite"/>
-      </stop>
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="50%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#f78166"/>
     </linearGradient>
-    
-    <!-- Filter for glow effect -->
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    
-    <filter id="textGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    
-    <!-- Pattern for subtle grid -->
+
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="url(#gridGradient)" stroke-width="0.5" opacity="0.15"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#58a6ff" stroke-width="0.5" opacity="0.12"/>
     </pattern>
-    <linearGradient id="gridGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#58a6ff"/>
-      <stop offset="100%" style="stop-color:#a371f7"/>
-    </linearGradient>
-    
-    <!-- Floating particles animation -->
-    <style><![CDATA[
-      @keyframes float {
-        0% { transform: translateY(0) scale(1); opacity: 0.6; }
-        50% { transform: translateY(-30px) scale(1.2); opacity: 1; }
-        100% { transform: translateY(0) scale(1); opacity: 0.6; }
-      }
-      @keyframes pulse {
-        0%, 100% { opacity: 0.4; r: 3; }
-        50% { opacity: 0.9; r: 6; }
-      }
-      @keyframes rotate {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      @keyframes shimmer {
-        0% { transform: translateX(-100%); }
-        100% { transform: translateX(100%); }
-      }
-    ]]></style>
   </defs>
-  
+
   <!-- Background -->
-  <rect width="1200" height="280" fill="url(#bgGradient)"/>
-  
-  <!-- Subtle grid pattern -->
-  <rect width="1200" height="280" fill="url(#grid)" opacity="0.3"/>
-  
-  <!-- Animated floating orbs (background decoration) -->
-  <g opacity="0.15">
-    <circle cx="100" cy="80" r="40" fill="url(#glow1)">
+  <rect width="1200" height="280" rx="8" fill="url(#bgGradient)"/>
+  <rect width="1200" height="280" rx="8" fill="url(#grid)" opacity="0.4"/>
+
+  <!-- Animated floating orbs (background) -->
+  <g opacity="0.2">
+    <circle cx="100" cy="80" r="45" fill="url(#glow1)">
       <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="40;50;40" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="45;55;45" dur="6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1100" cy="200" r="60" fill="url(#glow2)">
+    <circle cx="1100" cy="200" r="65" fill="url(#glow2)">
       <animate attributeName="cy" values="200;220;200" dur="7s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="60;70;60" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="65;75;65" dur="7s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="600" cy="50" r="30" fill="url(#glow3)">
+    <circle cx="600" cy="50" r="35" fill="url(#glow3)">
       <animate attributeName="cy" values="50;30;50" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="30;40;30" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="35;45;35" dur="5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="200" cy="220" r="35" fill="url(#glow1)">
+    <circle cx="200" cy="220" r="40" fill="url(#glow1)">
       <animate attributeName="cx" values="200;220;200" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="35;45;35" dur="8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="950" cy="100" r="25" fill="url(#glow2)">
+    <circle cx="950" cy="100" r="30" fill="url(#glow2)">
       <animate attributeName="cx" values="950;970;950" dur="6.5s" repeatCount="indefinite"/>
-      <animate attributeName="r" values="25;35;25" dur="6.5s" repeatCount="indefinite"/>
     </circle>
   </g>
-  
-  <!-- Animated geometric shapes floating -->
-  <g opacity="0.08">
-    <!-- Hexagon 1 -->
+
+  <!-- Animated geometric shapes (background) -->
+  <g opacity="0.12">
     <polygon points="300,120 320,110 340,110 360,120 340,130 320,130" fill="none" stroke="#58a6ff" stroke-width="1.5">
       <animateTransform attributeName="transform" type="rotate" from="0 330 120" to="360 330 120" dur="20s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="4s" repeatCount="indefinite"/>
     </polygon>
-    
-    <!-- Hexagon 2 -->
     <polygon points="850,160 865,152 880,152 895,160 880,168 865,168" fill="none" stroke="#a371f7" stroke-width="1.5">
       <animateTransform attributeName="transform" type="rotate" from="0 872 160" to="-360 872 160" dur="18s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="3.5s" repeatCount="indefinite"/>
     </polygon>
-    
-    <!-- Square 1 -->
     <rect x="150" y="180" width="25" height="25" fill="none" stroke="#f78166" stroke-width="1.5" rx="3">
       <animateTransform attributeName="transform" type="rotate" from="0 162.5 192.5" to="360 162.5 192.5" dur="15s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.08;0.15;0.08" dur="4.5s" repeatCount="indefinite"/>
     </rect>
-    
-    <!-- Triangle 1 -->
     <polygon points="1000,140 1015,120 1030,140" fill="none" stroke="#58a6ff" stroke-width="1.5">
       <animateTransform attributeName="transform" type="rotate" from="0 1015 130" to="360 1015 130" dur="22s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.08;0.18;0.08" dur="5s" repeatCount="indefinite"/>
     </polygon>
   </g>
-  
-  <!-- Animated connecting lines (subtle network effect) -->
-  <g stroke="url(#borderGradient)" stroke-width="0.5" opacity="0.15" stroke-dasharray="5,10">
+
+  <!-- Animated connecting lines (background) -->
+  <g stroke="url(#borderGradient)" stroke-width="0.6" opacity="0.18" stroke-dasharray="5,10">
     <line x1="100" y1="80" x2="300" y2="120">
       <animate attributeName="stroke-dashoffset" values="0;30" dur="3s" repeatCount="indefinite"/>
     </line>
@@ -165,135 +99,88 @@
     <line x1="850" y1="160" x2="1100" y2="200">
       <animate attributeName="stroke-dashoffset" values="0;30" dur="3s" repeatCount="indefinite"/>
     </line>
-    <line x1="1100" y1="200" x2="950" y2="100">
-      <animate attributeName="stroke-dashoffset" values="0;30" dur="4.5s" repeatCount="indefinite"/>
-    </line>
-    <line x1="950" y1="100" x2="200" y2="220">
-      <animate attributeName="stroke-dashoffset" values="0;30" dur="5s" repeatCount="indefinite"/>
-    </line>
-    <line x1="200" y1="220" x2="100" y2="80">
-      <animate attributeName="stroke-dashoffset" values="0;30" dur="3.5s" repeatCount="indefinite"/>
-    </line>
   </g>
-  
-  <!-- Floating particles (small circles) -->
-  <g opacity="0.4">
+
+  <!-- Floating particles (background) -->
+  <g opacity="0.5">
     <circle cx="80" cy="140" r="2" fill="#58a6ff">
       <animate attributeName="cy" values="140;110;140" dur="4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="1120" cy="180" r="1.5" fill="#a371f7">
+    <circle cx="1120" cy="180" r="2" fill="#a371f7">
       <animate attributeName="cy" values="180;200;180" dur="3.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="550" cy="90" r="1" fill="#f78166">
+    <circle cx="550" cy="90" r="1.5" fill="#f78166">
       <animate attributeName="cy" values="90;70;90" dur="3s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3s" repeatCount="indefinite"/>
     </circle>
     <circle cx="250" cy="250" r="2" fill="#58a6ff">
       <animate attributeName="cx" values="250;270;250" dur="4.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4.5s" repeatCount="indefinite"/>
     </circle>
     <circle cx="900" cy="60" r="1.5" fill="#a371f7">
       <animate attributeName="cx" values="900;920;900" dur="3.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="400" cy="200" r="1" fill="#f78166">
-      <animate attributeName="cy" values="200;180;200" dur="4.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="700" cy="120" r="2" fill="#58a6ff">
-      <animate attributeName="cy" values="120;100;120" dur="3.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="100" cy="40" r="1.5" fill="#a371f7">
-      <animate attributeName="cy" values="40;20;40" dur="4.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.8;0.3" dur="4.8s" repeatCount="indefinite"/>
     </circle>
   </g>
-  
-  <!-- Main content area - FOREGROUND (highest z-index) -->
-  <g filter="url(#textGlow)">
-    <!-- Shield/Security icon -->
-    <g transform="translate(80, 70)">
-      <svg width="80" height="80" viewBox="0 0 24 24">
-        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="url(#titleGradient)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <animate attributeName="stroke-dashoffset" values="0;50" dur="3s" repeatCount="indefinite"/>
-        </path>
-        <path d="M12 11v7" fill="none" stroke="url(#titleGradient)" stroke-width="1.5" stroke-linecap="round">
-          <animate attributeName="stroke-dasharray" values="1,7;7,1" dur="2s" repeatCount="indefinite"/>
-        </path>
-        <path d="M12 16h.01" fill="url(#titleGradient)" stroke-width="1.5" stroke-linecap="round">
-          <animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/>
-        </path>
-      </svg>
+
+  <!-- Foreground: Shield icon, Title, Subtitle, Pills -->
+  <g>
+    <!-- Shield icon -->
+    <g transform="translate(75, 78) scale(3.2)">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="url(#titleGradient)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M12 8v5" fill="none" stroke="url(#titleGradient)" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="12" cy="16" r="0.8" fill="url(#titleGradient)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
     </g>
-    
+
     <!-- Title -->
-    <text x="180" y="125" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" 
-          font-size="42" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.5px">
+    <text x="180" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+          font-size="34" font-weight="800" fill="url(#titleGradient)" letter-spacing="-0.3px">
       Awesome SAAS Data Security &amp; Protection
     </text>
-    
+
     <!-- Subtitle -->
-    <text x="180" y="170" font-family="'Segoe UI', 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif" 
-          font-size="18" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.3px">
+    <text x="180" y="158" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+          font-size="16" font-weight="400" fill="url(#subtitleGradient)" letter-spacing="0.2px">
       Curated SaaS Backup • SSPM • DLP • PII Detection • OAuth Governance • Immutable Vaults
     </text>
-    
-    <!-- Tag badges -->
-    <g transform="translate(180, 185)">
-      <g filter="url(#glow)">
-        <rect x="0" y="0" width="110" height="28" rx="14" fill="#1f6feb" fill-opacity="0.2" stroke="#1f6feb" stroke-width="1"/>
-        <text x="55" y="19" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#58a6ff" text-anchor="middle">🛡️ SSPM</text>
+
+    <!-- Tag pills -->
+    <g transform="translate(180, 182)">
+      <rect x="0" y="0" width="105" height="28" rx="14" fill="#1f6feb" fill-opacity="0.2" stroke="#1f6feb" stroke-width="1"/>
+      <text x="52.5" y="18.5" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#58a6ff" text-anchor="middle">🛡️ SSPM</text>
+
+      <g transform="translate(115, 0)">
+        <rect x="0" y="0" width="90" height="28" rx="14" fill="#a371f7" fill-opacity="0.2" stroke="#a371f7" stroke-width="1"/>
+        <text x="45" y="18.5" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#a371f7" text-anchor="middle">🔒 DLP</text>
       </g>
-      <g filter="url(#glow)" transform="translate(120, 0)">
-        <rect x="0" y="0" width="95" height="28" rx="14" fill="#a371f7" fill-opacity="0.2" stroke="#a371f7" stroke-width="1"/>
-        <text x="47.5" y="19" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#a371f7" text-anchor="middle">🔒 DLP</text>
+
+      <g transform="translate(215, 0)">
+        <rect x="0" y="0" width="95" height="28" rx="14" fill="#f78166" fill-opacity="0.2" stroke="#f78166" stroke-width="1"/>
+        <text x="47.5" y="18.5" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#f78166" text-anchor="middle">🎯 PII</text>
       </g>
-      <g filter="url(#glow)" transform="translate(225, 0)">
-        <rect x="0" y="0" width="105" height="28" rx="14" fill="#f78166" fill-opacity="0.2" stroke="#f78166" stroke-width="1"/>
-        <text x="52.5" y="19" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#f78166" text-anchor="middle">🎯 PII</text>
+
+      <g transform="translate(320, 0)">
+        <rect x="0" y="0" width="115" height="28" rx="14" fill="#3fb950" fill-opacity="0.2" stroke="#3fb950" stroke-width="1"/>
+        <text x="57.5" y="18.5" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#3fb950" text-anchor="middle">☁️ Backup</text>
       </g>
-      <g filter="url(#glow)" transform="translate(340, 0)">
-        <rect x="0" y="0" width="125" height="28" rx="14" fill="#3fb950" fill-opacity="0.2" stroke="#3fb950" stroke-width="1"/>
-        <text x="62.5" y="19" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#3fb950" text-anchor="middle">☁️ Backup</text>
-      </g>
-      <g filter="url(#glow)" transform="translate(475, 0)">
-        <rect x="0" y="0" width="115" height="28" rx="14" fill="#d29922" fill-opacity="0.2" stroke="#d29922" stroke-width="1"/>
-        <text x="57.5" y="19" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#d29922" text-anchor="middle">🔐 OAuth</text>
+
+      <g transform="translate(445, 0)">
+        <rect x="0" y="0" width="110" height="28" rx="14" fill="#d29922" fill-opacity="0.2" stroke="#d29922" stroke-width="1"/>
+        <text x="55" y="18.5" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#d29922" text-anchor="middle">🔐 OAuth</text>
       </g>
     </g>
   </g>
-  
-  <!-- Animated border frame -->
-  <rect x="2" y="2" width="1196" height="276" fill="none" stroke="url(#borderGradient)" stroke-width="2" rx="8">
-    <animate attributeName="stroke-width" values="2;3;2" dur="4s" repeatCount="indefinite"/>
-  </rect>
-  
-  <!-- Inner accent lines (top and bottom) -->
-  <line x1="200" y1="20" x2="1000" y2="20" stroke="url(#titleGradient)" stroke-width="1" opacity="0.5">
-    <animate attributeName="stroke-dasharray" values="800,0;0,800;800,0" dur="3s" repeatCount="indefinite"/>
-  </line>
-  <line x1="200" y1="260" x2="1000" y2="260" stroke="url(#titleGradient)" stroke-width="1" opacity="0.5">
-    <animate attributeName="stroke-dasharray" values="0,800;800,0;0,800" dur="3s" repeatCount="indefinite"/>
-  </line>
-  
-  <!-- Version/Date badge (bottom right) -->
-  <g transform="translate(980, 230)" filter="url(#glow)">
-    <rect x="0" y="0" width="180" height="32" rx="16" fill="#161b22" fill-opacity="0.9" stroke="#30363d" stroke-width="1"/>
-    <text x="90" y="21" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#8b949e" text-anchor="middle">
-      📅 Updated Dec 2026
-    </text>
+
+  <!-- Border frame -->
+  <rect x="2" y="2" width="1196" height="276" fill="none" stroke="url(#borderGradient)" stroke-width="2" rx="8"/>
+
+  <!-- Bottom badges -->
+  <g transform="translate(980, 232)">
+    <rect x="0" y="0" width="180" height="30" rx="15" fill="#161b22" fill-opacity="0.9" stroke="#30363d" stroke-width="1"/>
+    <text x="90" y="19.5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#8b949e" text-anchor="middle">📅 Updated Dec 2026</text>
   </g>
-  
-  <!-- GitHub link indicator (bottom left) -->
-  <g transform="translate(40, 230)" filter="url(#glow)">
-    <rect x="0" y="0" width="160" height="32" rx="16" fill="#161b22" fill-opacity="0.9" stroke="#30363d" stroke-width="1"/>
-    <a href="https://github.com/ishandutta2007/Awesome-SAAS-Data-Security-Protection" target="_blank">
-      <text x="80" y="21" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#58a6ff" text-anchor="middle" style="cursor:pointer;">
-        ⭐ View on GitHub
-      </text>
-    </a>
+
+  <g transform="translate(40, 232)">
+    <rect x="0" y="0" width="160" height="30" rx="15" fill="#161b22" fill-opacity="0.9" stroke="#30363d" stroke-width="1"/>
+    <text x="80" y="19.5" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#58a6ff" text-anchor="middle">⭐ View on GitHub</text>
   </g>
 </svg>
